@@ -105,6 +105,7 @@
 	}
 
 	const accessOptions: TConnectedAppAccess[] = ['read', 'write'];
+	const skeletonClass = 'animate-pulse rounded-md bg-c-on-bg/15 text-transparent';
 </script>
 
 <MetaTag
@@ -182,35 +183,40 @@
 						? 'ring-c-success'
 						: 'ring-c-bg-tertiary'} transition"
 				>
+					<!-- While the client loads, the same elements hold placeholder text,
+					hidden behind a skeleton, so nothing moves when it arrives. -->
 					<div class="flex w-full flex-wrap items-center gap-x-2.5 gap-y-1.5">
 						<div class="flex min-w-0 flex-shrink items-center gap-2">
 							<IconRobot class="h-6 w-6 flex-shrink-0 text-c-on-bg" />
-							{#if client}
-								<p class="min-w-0 flex-shrink break-words text-lg font-semibold">{client.name}</p>
-							{:else}
-								<p class="h-5 w-32 animate-pulse rounded-md bg-c-on-bg/15" />
-							{/if}
+							<p
+								class="min-w-0 flex-shrink break-words text-lg font-semibold {client
+									? ''
+									: skeletonClass}"
+							>
+								{client ? client.name : 'Loading app'}
+							</p>
 						</div>
-						{#if client}
-							<ConnectedAppBadge verified={Boolean(client.verified_brand)} />
-						{/if}
+						<ConnectedAppBadge verified={Boolean(client?.verified_brand)} placeholder={!client} />
 					</div>
 					<div class="flex w-full flex-col gap-1.5 text-sm text-c-on-bg/60">
-						{#if client}
-							<p class="flex items-start gap-1.5 break-all">
-								<IconLink class="mt-0.5 h-4 w-4 flex-shrink-0" />
-								{client.kind === 'metadata_document'
-									? $LL.Account.ConnectedApps.Consent.PublishedBy({ host: client.client_host })
-									: $LL.Account.ConnectedApps.Consent.SelfRegistered()}
-							</p>
-							<p class="flex items-start gap-1.5 break-all">
-								<IconArrowRight class="mt-0.5 h-4 w-4 flex-shrink-0" />
-								{$LL.Account.ConnectedApps.Consent.RedirectsTo({ host: client.redirect_host })}
-							</p>
-						{:else}
-							<p class="h-4 w-48 animate-pulse rounded bg-c-on-bg/10" />
-							<p class="h-4 w-40 animate-pulse rounded bg-c-on-bg/10" />
-						{/if}
+						<p class="flex items-start gap-1.5 break-all">
+							<IconLink class="mt-0.5 h-4 w-4 flex-shrink-0" />
+							<span class={client ? '' : skeletonClass}>
+								{!client
+									? $LL.Account.ConnectedApps.Consent.PublishedBy({ host: 'loading.example.com' })
+									: client.kind === 'metadata_document'
+										? $LL.Account.ConnectedApps.Consent.PublishedBy({ host: client.client_host })
+										: $LL.Account.ConnectedApps.Consent.SelfRegistered()}
+							</span>
+						</p>
+						<p class="flex items-start gap-1.5 break-all">
+							<IconArrowRight class="mt-0.5 h-4 w-4 flex-shrink-0" />
+							<span class={client ? '' : skeletonClass}>
+								{$LL.Account.ConnectedApps.Consent.RedirectsTo({
+									host: client ? client.redirect_host : 'loading.example'
+								})}
+							</span>
+						</p>
 						{#if isOnDevice}
 							<p class="flex items-start gap-1.5 text-c-secondary">
 								<IconWarning class="mt-0.5 h-4 w-4 flex-shrink-0" />
