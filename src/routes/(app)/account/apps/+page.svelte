@@ -12,13 +12,16 @@
 	import MetaTag from '$components/utils/MetaTag.svelte';
 	import LL, { locale } from '$i18n/i18n-svelte';
 	import { getAppFromAppId } from '$routes/(app)/account/apps/helpers';
+	import McpConnections from '$routes/(app)/account/apps/McpConnections.svelte';
 	import { clickoutside } from '$ts/actions/clickoutside';
 	import { expandCollapse } from '$ts/animation/transitions';
 	import { staticAssetBaseUrl } from '$ts/constants/main';
 	import { previewImageVersion } from '$ts/constants/previewImageVersion';
 	import { sessionStore } from '$ts/constants/supabase';
+	import { isAdmin } from '$ts/helpers/admin/roles';
 	import { getRelativeDate } from '$ts/helpers/getRelativeDate';
 	import { deleteUserToken, getUserTokens } from '$ts/queries/tokens';
+	import { userSummary } from '$ts/stores/user/summary';
 	import { createMutation, createQuery } from '@tanstack/svelte-query';
 	import { quadOut } from 'svelte/easing';
 
@@ -80,6 +83,13 @@
 		<p class="mb-4 px-5 leading-relaxed md:mb-6">
 			{$LL.Account.Apps.PageParagraph()}
 		</p>
+		{#if isAdmin($userSummary?.roles || [])}
+			<!-- MCP clients are for admins only -->
+			<McpConnections />
+			<p class="mb-3 mt-6 px-5 font-semibold md:mt-8">
+				{$LL.Account.ConnectedApps.OtherAppsTitle()}
+			</p>
+		{/if}
 		<div class="w-full px-3">
 			<AccountPageCard>
 				{#if $tokensQuery?.isError}
@@ -227,7 +237,7 @@
 							disabled={$deleteTokenMutation?.isPending}
 							onClick={resetModal}
 							size="sm"
-							type="no-bg-on-bg"
+							type="bg-secondary"
 							buttonType="button"
 						>
 							{$LL.Shared.CancelButton()}

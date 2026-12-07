@@ -2044,6 +2044,149 @@ type RootTranslation = {
 				}
 			}
 		}
+		ConnectedApps: {
+			/**
+			 * C​o​n​n​e​c​t​e​d​ ​A​p​p​s
+			 */
+			MenuTitle: string
+			Mcp: {
+				/**
+				 * A​d​m​i​n​ ​M​C​P
+				 */
+				Title: string
+				/**
+				 * C​o​n​n​e​c​t​ ​C​l​a​u​d​e​,​ ​C​h​a​t​G​P​T​,​ ​C​u​r​s​o​r​ ​o​r​ ​a​n​o​t​h​e​r​ ​M​C​P​ ​c​l​i​e​n​t​ ​t​o​ ​w​o​r​k​ ​o​n​ ​S​t​a​b​l​e​c​o​g​ ​a​s​ ​y​o​u​r​s​e​l​f​:​ ​r​e​v​i​e​w​ ​t​h​e​ ​g​a​l​l​e​r​y​,​ ​l​o​o​k​ ​u​p​ ​u​s​e​r​s​,​ ​r​e​a​d​ ​l​o​g​s​ ​a​n​d​ ​w​a​t​c​h​ ​t​h​e​ ​s​y​s​t​e​m​.​ ​A​d​d​ ​t​h​i​s​ ​s​e​r​v​e​r​ ​U​R​L​ ​t​o​ ​y​o​u​r​ ​c​l​i​e​n​t​,​ ​t​h​e​n​ ​a​p​p​r​o​v​e​ ​t​h​e​ ​c​o​n​n​e​c​t​i​o​n​ ​w​h​e​n​ ​i​t​ ​o​p​e​n​s​ ​S​t​a​b​l​e​c​o​g​.
+				 */
+				Paragraph: string
+				/**
+				 * S​e​r​v​e​r​ ​U​R​L
+				 */
+				ServerUrlTitle: string
+				/**
+				 * Y​o​u​ ​h​a​v​e​n​'​t​ ​c​o​n​n​e​c​t​e​d​ ​a​n​y​ ​M​C​P​ ​c​l​i​e​n​t​s​ ​y​e​t​.
+				 */
+				NoConnections: string
+				/**
+				 * M​C​P​ ​C​l​i​e​n​t​s
+				 */
+				ConnectionsTitle: string
+			}
+			/**
+			 * O​t​h​e​r​ ​A​p​p​s
+			 */
+			OtherAppsTitle: string
+			/**
+			 * A​c​c​e​s​s
+			 */
+			AccessTitle: string
+			Access: {
+				/**
+				 * R​e​a​d​ ​o​n​l​y
+				 */
+				ReadTitle: string
+				/**
+				 * R​e​a​d​ ​&​ ​w​r​i​t​e
+				 */
+				WriteTitle: string
+				/**
+				 * L​o​o​k​ ​u​p​ ​u​s​e​r​s​,​ ​g​e​n​e​r​a​t​i​o​n​s​,​ ​s​t​a​t​s​ ​a​n​d​ ​l​o​g​s​.​ ​I​t​ ​c​a​n​'​t​ ​c​h​a​n​g​e​ ​a​n​y​t​h​i​n​g​.
+				 */
+				ReadParagraph: string
+				/**
+				 * A​l​s​o​ ​r​e​v​i​e​w​ ​t​h​e​ ​g​a​l​l​e​r​y​,​ ​b​a​n​ ​u​s​e​r​s​ ​a​n​d​ ​d​o​m​a​i​n​s​,​ ​g​i​f​t​ ​c​r​e​d​i​t​s​,​ ​d​e​l​e​t​e​ ​g​e​n​e​r​a​t​i​o​n​s​,​ ​a​n​d​ ​c​h​a​n​g​e​ ​m​o​d​e​l​s​ ​a​n​d​ ​t​h​e​ ​g​e​n​e​r​a​t​i​o​n​ ​b​a​c​k​e​n​d​.
+				 */
+				WriteParagraph: string
+			}
+			Badge: {
+				/**
+				 * V​e​r​i​f​i​e​d
+				 */
+				Verified: string
+				/**
+				 * U​n​v​e​r​i​f​i​e​d
+				 */
+				Unverified: string
+			}
+			/**
+			 * {​n​a​m​e​}​ ​w​i​l​l​ ​l​o​s​e​ ​a​c​c​e​s​s​ ​t​o​ ​t​h​e​ ​a​d​m​i​n​ ​t​o​o​l​s​ ​r​i​g​h​t​ ​a​w​a​y​.​ ​T​o​ ​u​s​e​ ​i​t​ ​a​g​a​i​n​,​ ​c​o​n​n​e​c​t​ ​i​t​ ​a​g​a​i​n​ ​f​r​o​m​ ​t​h​e​ ​a​p​p​.
+			 * @param {unknown} name
+			 */
+			RevokeParagraph: RequiredParams<'name'>
+			Consent: {
+				/**
+				 * C​o​n​n​e​c​t​ ​{​n​a​m​e​}
+				 * @param {unknown} name
+				 */
+				PageTitle: RequiredParams<'name'>
+				/**
+				 * C​o​n​n​e​c​t​ ​a​n​ ​A​p​p
+				 */
+				PageTitleFallback: string
+				/**
+				 * T​h​i​s​ ​a​p​p​ ​i​s​ ​a​s​k​i​n​g​ ​t​o​ ​u​s​e​ ​S​t​a​b​l​e​c​o​g​'​s​ ​a​d​m​i​n​ ​t​o​o​l​s​ ​a​s​ ​y​o​u​.
+				 */
+				PageParagraph: string
+				/**
+				 * C​o​n​n​e​c​t​ ​a​n​ ​A​p​p
+				 */
+				SignInTitle: string
+				/**
+				 * S​i​g​n​ ​i​n​ ​w​i​t​h​ ​y​o​u​r​ ​a​d​m​i​n​ ​a​c​c​o​u​n​t​ ​t​o​ ​c​o​n​n​e​c​t​ ​t​h​i​s​ ​a​p​p​.
+				 */
+				SignInParagraph: string
+				/**
+				 * T​h​i​s​ ​r​e​q​u​e​s​t​ ​i​s​ ​i​n​c​o​m​p​l​e​t​e​.​ ​S​t​a​r​t​ ​c​o​n​n​e​c​t​i​n​g​ ​a​g​a​i​n​ ​f​r​o​m​ ​t​h​e​ ​a​p​p​.
+				 */
+				IncompleteParagraph: string
+				/**
+				 * O​n​l​y​ ​S​t​a​b​l​e​c​o​g​ ​a​d​m​i​n​s​ ​c​a​n​ ​c​o​n​n​e​c​t​ ​M​C​P​ ​c​l​i​e​n​t​s​.
+				 */
+				NotAdminParagraph: string
+				/**
+				 * P​u​b​l​i​s​h​e​d​ ​b​y​ ​{​h​o​s​t​}
+				 * @param {unknown} host
+				 */
+				PublishedBy: RequiredParams<'host'>
+				/**
+				 * S​e​l​f​-​r​e​g​i​s​t​e​r​e​d​,​ ​u​n​k​n​o​w​n​ ​p​u​b​l​i​s​h​e​r
+				 */
+				SelfRegistered: string
+				/**
+				 * R​e​d​i​r​e​c​t​s​ ​t​o​ ​{​h​o​s​t​}
+				 * @param {unknown} host
+				 */
+				RedirectsTo: RequiredParams<'host'>
+				/**
+				 * R​e​d​i​r​e​c​t​s​ ​t​o​ ​a​n​ ​a​p​p​ ​r​u​n​n​i​n​g​ ​o​n​ ​y​o​u​r​ ​d​e​v​i​c​e
+				 */
+				OnDevice: string
+				/**
+				 * O​n​l​y​ ​a​p​p​r​o​v​e​ ​i​f​ ​y​o​u​ ​s​t​a​r​t​e​d​ ​t​h​i​s​ ​y​o​u​r​s​e​l​f
+				 */
+				OnlyIfYouStarted: string
+				/**
+				 * S​i​g​n​e​d​ ​i​n​ ​a​s
+				 */
+				SignedInAs: string
+				/**
+				 * A​p​p​r​o​v​e
+				 */
+				ApproveButton: string
+				/**
+				 * D​e​n​y
+				 */
+				DenyButton: string
+				/**
+				 * C​o​n​n​e​c​t​e​d​!
+				 */
+				SuccessTitle: string
+				/**
+				 * Y​o​u​ ​c​a​n​ ​r​e​t​u​r​n​ ​t​o​ ​{​n​a​m​e​}​ ​n​o​w​.
+				 * @param {unknown} name
+				 */
+				SuccessParagraph: RequiredParams<'name'>
+			}
+		}
 		Subscription: {
 			Status: {
 				/**
@@ -5558,6 +5701,144 @@ export type TranslationFunctions = {
 					 */
 					RevokeAccessButton: () => LocalizedString
 				}
+			}
+		}
+		ConnectedApps: {
+			/**
+			 * Connected Apps
+			 */
+			MenuTitle: () => LocalizedString
+			Mcp: {
+				/**
+				 * Admin MCP
+				 */
+				Title: () => LocalizedString
+				/**
+				 * Connect Claude, ChatGPT, Cursor or another MCP client to work on Stablecog as yourself: review the gallery, look up users, read logs and watch the system. Add this server URL to your client, then approve the connection when it opens Stablecog.
+				 */
+				Paragraph: () => LocalizedString
+				/**
+				 * Server URL
+				 */
+				ServerUrlTitle: () => LocalizedString
+				/**
+				 * You haven't connected any MCP clients yet.
+				 */
+				NoConnections: () => LocalizedString
+				/**
+				 * MCP Clients
+				 */
+				ConnectionsTitle: () => LocalizedString
+			}
+			/**
+			 * Other Apps
+			 */
+			OtherAppsTitle: () => LocalizedString
+			/**
+			 * Access
+			 */
+			AccessTitle: () => LocalizedString
+			Access: {
+				/**
+				 * Read only
+				 */
+				ReadTitle: () => LocalizedString
+				/**
+				 * Read & write
+				 */
+				WriteTitle: () => LocalizedString
+				/**
+				 * Look up users, generations, stats and logs. It can't change anything.
+				 */
+				ReadParagraph: () => LocalizedString
+				/**
+				 * Also review the gallery, ban users and domains, gift credits, delete generations, and change models and the generation backend.
+				 */
+				WriteParagraph: () => LocalizedString
+			}
+			Badge: {
+				/**
+				 * Verified
+				 */
+				Verified: () => LocalizedString
+				/**
+				 * Unverified
+				 */
+				Unverified: () => LocalizedString
+			}
+			/**
+			 * {name} will lose access to the admin tools right away. To use it again, connect it again from the app.
+			 */
+			RevokeParagraph: (arg: { name: unknown }) => LocalizedString
+			Consent: {
+				/**
+				 * Connect {name}
+				 */
+				PageTitle: (arg: { name: unknown }) => LocalizedString
+				/**
+				 * Connect an App
+				 */
+				PageTitleFallback: () => LocalizedString
+				/**
+				 * This app is asking to use Stablecog's admin tools as you.
+				 */
+				PageParagraph: () => LocalizedString
+				/**
+				 * Connect an App
+				 */
+				SignInTitle: () => LocalizedString
+				/**
+				 * Sign in with your admin account to connect this app.
+				 */
+				SignInParagraph: () => LocalizedString
+				/**
+				 * This request is incomplete. Start connecting again from the app.
+				 */
+				IncompleteParagraph: () => LocalizedString
+				/**
+				 * Only Stablecog admins can connect MCP clients.
+				 */
+				NotAdminParagraph: () => LocalizedString
+				/**
+				 * Published by {host}
+				 */
+				PublishedBy: (arg: { host: unknown }) => LocalizedString
+				/**
+				 * Self-registered, unknown publisher
+				 */
+				SelfRegistered: () => LocalizedString
+				/**
+				 * Redirects to {host}
+				 */
+				RedirectsTo: (arg: { host: unknown }) => LocalizedString
+				/**
+				 * Redirects to an app running on your device
+				 */
+				OnDevice: () => LocalizedString
+				/**
+				 * Only approve if you started this yourself
+				 */
+				OnlyIfYouStarted: () => LocalizedString
+				/**
+				 * Signed in as
+				 */
+				SignedInAs: () => LocalizedString
+				/**
+				 * Approve
+				 */
+				ApproveButton: () => LocalizedString
+				/**
+				 * Deny
+				 */
+				DenyButton: () => LocalizedString
+				/**
+				 * Connected!
+				 */
+				SuccessTitle: () => LocalizedString
+				/**
+				 * You can return to {name} now.
+				 */
+				SuccessParagraph: (arg: { name: unknown }) => LocalizedString
 			}
 		}
 		Subscription: {

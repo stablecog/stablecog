@@ -684,6 +684,55 @@ const es: Translation = {
 				}
 			}
 		},
+		ConnectedApps: {
+			MenuTitle: 'Συνδεδεμένες εφαρμογές',
+			Mcp: {
+				Title: 'Admin MCP',
+				Paragraph:
+					'Συνδέστε το Claude, το ChatGPT, το Cursor ή άλλον MCP client για να εργάζεστε στο Stablecog με τον λογαριασμό σας: έλεγχος της γκαλερί, αναζήτηση χρηστών, ανάγνωση logs και παρακολούθηση του συστήματος. Προσθέστε αυτό το URL διακομιστή στον client σας και εγκρίνετε τη σύνδεση όταν ανοίξει το Stablecog.',
+				ServerUrlTitle: 'URL διακομιστή',
+				NoConnections: 'Δεν έχετε συνδέσει ακόμα κανέναν MCP client.',
+				ConnectionsTitle: 'MCP clients'
+			},
+			OtherAppsTitle: 'Άλλες εφαρμογές',
+			AccessTitle: 'Πρόσβαση',
+			Access: {
+				ReadTitle: 'Μόνο ανάγνωση',
+				WriteTitle: 'Ανάγνωση και εγγραφή',
+				ReadParagraph:
+					'Προβολή χρηστών, δημιουργιών, στατιστικών και logs. Δεν μπορεί να αλλάξει τίποτα.',
+				WriteParagraph:
+					'Επιπλέον έλεγχος της γκαλερί, αποκλεισμός χρηστών και domains, δωρεά credits, διαγραφή δημιουργιών και αλλαγή μοντέλων και του backend δημιουργίας.'
+			},
+			Badge: {
+				Verified: 'Επαληθευμένη',
+				Unverified: 'Μη επαληθευμένη'
+			},
+			RevokeParagraph:
+				'Η εφαρμογή {name} θα χάσει αμέσως την πρόσβαση στα εργαλεία διαχείρισης. Για να τη χρησιμοποιήσετε ξανά, συνδέστε τη ξανά από την εφαρμογή.',
+			Consent: {
+				PageTitle: 'Σύνδεση του {name}',
+				PageTitleFallback: 'Σύνδεση εφαρμογής',
+				PageParagraph:
+					'Αυτή η εφαρμογή ζητά να χρησιμοποιήσει τα εργαλεία διαχείρισης του Stablecog εκ μέρους σας.',
+				SignInTitle: 'Σύνδεση εφαρμογής',
+				SignInParagraph:
+					'Συνδεθείτε με τον λογαριασμό διαχειριστή σας για να συνδέσετε αυτή την εφαρμογή.',
+				IncompleteParagraph:
+					'Αυτό το αίτημα είναι ελλιπές. Ξεκινήστε ξανά τη σύνδεση από την εφαρμογή.',
+				NotAdminParagraph: 'Μόνο οι διαχειριστές του Stablecog μπορούν να συνδέσουν MCP clients.',
+				PublishedBy: 'Δημοσιεύεται από {host}',
+				SelfRegistered: 'Αυτο-καταχωρημένη, άγνωστος εκδότης',
+				RedirectsTo: 'Ανακατευθύνει στο {host}',
+				OnDevice: 'Ανακατευθύνει σε εφαρμογή στη συσκευή σας',
+				OnlyIfYouStarted: 'Εγκρίνετε μόνο αν το ξεκινήσατε εσείς',
+				SignedInAs: 'Συνδεδεμένοι ως',
+				ApproveButton: 'Έγκριση',
+				DenyButton: 'Απόρριψη',
+				SuccessTitle: 'Συνδέθηκε!',
+				SuccessParagraph: 'Μπορείτε τώρα να επιστρέψετε στο {name}.'
+			}
+		},
 		Subscription: {
 			Status: { ActiveTitle: 'Active', CancellingTitle: 'Cancelling', CancelledTitle: 'Cancelled' },
 			UpdateSubscriptionTitle: 'Ενημέρωση Συνδρομής',

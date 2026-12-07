@@ -660,6 +660,51 @@ const en: BaseTranslation = {
 				}
 			}
 		},
+		ConnectedApps: {
+			MenuTitle: 'Connected Apps',
+			Mcp: {
+				Title: 'Admin MCP',
+				Paragraph:
+					'Connect Claude, ChatGPT, Cursor or another MCP client to work on Stablecog as yourself: review the gallery, look up users, read logs and watch the system. Add this server URL to your client, then approve the connection when it opens Stablecog.',
+				ServerUrlTitle: 'Server URL',
+				NoConnections: "You haven't connected any MCP clients yet.",
+				ConnectionsTitle: 'MCP Clients'
+			},
+			OtherAppsTitle: 'Other Apps',
+			AccessTitle: 'Access',
+			Access: {
+				ReadTitle: 'Read only',
+				WriteTitle: 'Read & write',
+				ReadParagraph: "Look up users, generations, stats and logs. It can't change anything.",
+				WriteParagraph:
+					'Also review the gallery, ban users and domains, gift credits, delete generations, and change models and the generation backend.'
+			},
+			Badge: {
+				Verified: 'Verified',
+				Unverified: 'Unverified'
+			},
+			RevokeParagraph:
+				'{name} will lose access to the admin tools right away. To use it again, connect it again from the app.',
+			Consent: {
+				PageTitle: 'Connect {name}',
+				PageTitleFallback: 'Connect an App',
+				PageParagraph: "This app is asking to use Stablecog's admin tools as you.",
+				SignInTitle: 'Connect an App',
+				SignInParagraph: 'Sign in with your admin account to connect this app.',
+				IncompleteParagraph: 'This request is incomplete. Start connecting again from the app.',
+				NotAdminParagraph: 'Only Stablecog admins can connect MCP clients.',
+				PublishedBy: 'Published by {host}',
+				SelfRegistered: 'Self-registered, unknown publisher',
+				RedirectsTo: 'Redirects to {host}',
+				OnDevice: 'Redirects to an app running on your device',
+				OnlyIfYouStarted: 'Only approve if you started this yourself',
+				SignedInAs: 'Signed in as',
+				ApproveButton: 'Approve',
+				DenyButton: 'Deny',
+				SuccessTitle: 'Connected!',
+				SuccessParagraph: 'You can return to {name} now.'
+			}
+		},
 		Subscription: {
 			Status: { ActiveTitle: 'Active', CancellingTitle: 'Cancelling', CancelledTitle: 'Cancelled' },
 			UpdateSubscriptionTitle: 'Update Subscription',

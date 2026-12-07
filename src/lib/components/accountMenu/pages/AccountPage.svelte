@@ -4,6 +4,7 @@
 	import type { TAccountDropdownPage } from '$components/accountMenu/types';
 	import ProductIdBadge from '$components/badges/ProductIdBadge.svelte';
 	import IconDarkMode from '$components/icons/IconDarkMode.svelte';
+	import IconGrid from '$components/icons/IconGrid.svelte';
 	import IconLanguage from '$components/icons/IconLanguage.svelte';
 	import IconLocale from '$components/icons/IconLocale.svelte';
 	import IconProfile from '$components/icons/IconProfile.svelte';
@@ -79,6 +80,16 @@
 						class="min-w-0 flex-1 overflow-hidden overflow-ellipsis text-left text-c-on-bg transition not-touch:group-hover:text-c-primary"
 					>
 						{$LL.Admin.AdminTab()}
+					</p>
+				</div>
+			</DropdownItem>
+			<DropdownItem href="/account/apps" onClick={closeMenu}>
+				<div class="flex min-w-0 flex-1 items-center justify-start gap-2.5">
+					<IconGrid class="text-c-text h-6 w-6 transition not-touch:group-hover:text-c-primary" />
+					<p
+						class="min-w-0 flex-1 overflow-hidden overflow-ellipsis text-left text-c-on-bg transition not-touch:group-hover:text-c-primary"
+					>
+						{$LL.Account.ConnectedApps.MenuTitle()}
 					</p>
 				</div>
 			</DropdownItem>

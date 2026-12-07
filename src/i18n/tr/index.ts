@@ -686,6 +686,52 @@ const tr: Translation = {
 				}
 			}
 		},
+		ConnectedApps: {
+			MenuTitle: 'Bağlı Uygulamalar',
+			Mcp: {
+				Title: 'Yönetici MCP',
+				Paragraph:
+					"Claude, ChatGPT, Cursor veya başka bir MCP istemcisini bağlayarak Stablecog üzerinde kendi hesabınla çalış: galeriyi incele, kullanıcıları ara, logları oku ve sistemi izle. Bu sunucu URL'sini istemcine ekle, Stablecog açıldığında da bağlantıyı onayla.",
+				ServerUrlTitle: "Sunucu URL'si",
+				NoConnections: 'Henüz bir MCP istemcisi bağlamadın.',
+				ConnectionsTitle: 'MCP İstemcileri'
+			},
+			OtherAppsTitle: 'Diğer Uygulamalar',
+			AccessTitle: 'Erişim',
+			Access: {
+				ReadTitle: 'Salt okunur',
+				WriteTitle: 'Okuma ve yazma',
+				ReadParagraph:
+					'Kullanıcıları, üretimleri, istatistikleri ve logları görüntüler. Hiçbir şeyi değiştiremez.',
+				WriteParagraph:
+					'Ayrıca galeriyi inceler, kullanıcıları ve alan adlarını yasaklar, kredi hediye eder, üretimleri siler, modelleri ve üretim altyapısını değiştirir.'
+			},
+			Badge: {
+				Verified: 'Doğrulanmış',
+				Unverified: 'Doğrulanmamış'
+			},
+			RevokeParagraph:
+				'{name} yönetici araçlarına erişimini hemen kaybedecek. Tekrar kullanmak için uygulamadan yeniden bağla.',
+			Consent: {
+				PageTitle: '{name} Bağla',
+				PageTitleFallback: 'Uygulama Bağla',
+				PageParagraph: 'Bu uygulama Stablecog yönetici araçlarını senin adına kullanmak istiyor.',
+				SignInTitle: 'Uygulama Bağla',
+				SignInParagraph: 'Bu uygulamayı bağlamak için yönetici hesabınla giriş yap.',
+				IncompleteParagraph: 'Bu istek eksik. Bağlantıyı uygulamadan yeniden başlat.',
+				NotAdminParagraph: 'Yalnızca Stablecog yöneticileri MCP istemcisi bağlayabilir.',
+				PublishedBy: 'Yayıncı: {host}',
+				SelfRegistered: 'Kendi kendine kayıtlı, yayıncı bilinmiyor',
+				RedirectsTo: 'Yönlendirme: {host}',
+				OnDevice: 'Cihazında çalışan bir uygulamaya yönlendirir',
+				OnlyIfYouStarted: 'Yalnızca bunu kendin başlattıysan onayla',
+				SignedInAs: 'Giriş yapılan hesap:',
+				ApproveButton: 'Onayla',
+				DenyButton: 'Reddet',
+				SuccessTitle: 'Bağlandı!',
+				SuccessParagraph: 'Artık {name} uygulamasına dönebilirsin.'
+			}
+		},
 		Subscription: {
 			Status: {
 				ActiveTitle: 'Aktif',

@@ -661,6 +661,52 @@ const de: Translation = {
 				}
 			}
 		},
+		ConnectedApps: {
+			MenuTitle: 'Verbundene Apps',
+			Mcp: {
+				Title: 'Admin-MCP',
+				Paragraph:
+					'Verbinde Claude, ChatGPT, Cursor oder einen anderen MCP-Client, um in deinem Namen an Stablecog zu arbeiten: die Galerie prüfen, Nutzer nachschlagen, Logs lesen und das System überwachen. Füge diese Server-URL in deinem Client hinzu und bestätige die Verbindung, wenn sich Stablecog öffnet.',
+				ServerUrlTitle: 'Server-URL',
+				NoConnections: 'Du hast noch keine MCP-Clients verbunden.',
+				ConnectionsTitle: 'MCP-Clients'
+			},
+			OtherAppsTitle: 'Andere Apps',
+			AccessTitle: 'Zugriff',
+			Access: {
+				ReadTitle: 'Nur lesen',
+				WriteTitle: 'Lesen & schreiben',
+				ReadParagraph: 'Nutzer, Generierungen, Statistiken und Logs ansehen. Kann nichts ändern.',
+				WriteParagraph:
+					'Außerdem die Galerie prüfen, Nutzer und Domains sperren, Credits verschenken, Generierungen löschen sowie Modelle und das Generierungs-Backend ändern.'
+			},
+			Badge: {
+				Verified: 'Verifiziert',
+				Unverified: 'Nicht verifiziert'
+			},
+			RevokeParagraph:
+				'{name} verliert sofort den Zugriff auf die Admin-Tools. Um die App wieder zu nutzen, verbinde sie erneut aus der App heraus.',
+			Consent: {
+				PageTitle: '{name} verbinden',
+				PageTitleFallback: 'App verbinden',
+				PageParagraph: 'Diese App möchte die Admin-Tools von Stablecog in deinem Namen nutzen.',
+				SignInTitle: 'App verbinden',
+				SignInParagraph: 'Melde dich mit deinem Admin-Konto an, um diese App zu verbinden.',
+				IncompleteParagraph:
+					'Diese Anfrage ist unvollständig. Starte die Verbindung erneut aus der App.',
+				NotAdminParagraph: 'Nur Stablecog-Admins können MCP-Clients verbinden.',
+				PublishedBy: 'Veröffentlicht von {host}',
+				SelfRegistered: 'Selbst registriert, unbekannter Herausgeber',
+				RedirectsTo: 'Leitet weiter zu {host}',
+				OnDevice: 'Leitet zu einer App auf deinem Gerät weiter',
+				OnlyIfYouStarted: 'Bestätige nur, wenn du das selbst gestartet hast',
+				SignedInAs: 'Angemeldet als',
+				ApproveButton: 'Zulassen',
+				DenyButton: 'Ablehnen',
+				SuccessTitle: 'Verbunden!',
+				SuccessParagraph: 'Du kannst jetzt zu {name} zurückkehren.'
+			}
+		},
 		Subscription: {
 			Status: { ActiveTitle: 'Active', CancellingTitle: 'Cancelling', CancelledTitle: 'Cancelled' },
 			UpdateSubscriptionTitle: 'Abonnement erneuern',

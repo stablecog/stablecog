@@ -665,6 +665,51 @@ const nl: Translation = {
 				}
 			}
 		},
+		ConnectedApps: {
+			MenuTitle: 'Gekoppelde apps',
+			Mcp: {
+				Title: 'Admin-MCP',
+				Paragraph:
+					'Koppel Claude, ChatGPT, Cursor of een andere MCP-client om als jezelf aan Stablecog te werken: de galerij beoordelen, gebruikers opzoeken, logs lezen en het systeem in de gaten houden. Voeg deze server-URL toe aan je client en keur de koppeling goed wanneer Stablecog opent.',
+				ServerUrlTitle: 'Server-URL',
+				NoConnections: 'Je hebt nog geen MCP-clients gekoppeld.',
+				ConnectionsTitle: 'MCP-clients'
+			},
+			OtherAppsTitle: 'Andere apps',
+			AccessTitle: 'Toegang',
+			Access: {
+				ReadTitle: 'Alleen lezen',
+				WriteTitle: 'Lezen en schrijven',
+				ReadParagraph: 'Gebruikers, generaties, statistieken en logs bekijken. Kan niets wijzigen.',
+				WriteParagraph:
+					'Ook de galerij beoordelen, gebruikers en domeinen blokkeren, credits schenken, generaties verwijderen en modellen en de generatie-backend wijzigen.'
+			},
+			Badge: {
+				Verified: 'Geverifieerd',
+				Unverified: 'Niet geverifieerd'
+			},
+			RevokeParagraph:
+				'{name} verliest direct de toegang tot de admintools. Koppel de app opnieuw vanuit de app om hem weer te gebruiken.',
+			Consent: {
+				PageTitle: '{name} koppelen',
+				PageTitleFallback: 'App koppelen',
+				PageParagraph: 'Deze app vraagt om de admintools van Stablecog namens jou te gebruiken.',
+				SignInTitle: 'App koppelen',
+				SignInParagraph: 'Log in met je adminaccount om deze app te koppelen.',
+				IncompleteParagraph: 'Dit verzoek is onvolledig. Begin opnieuw met koppelen vanuit de app.',
+				NotAdminParagraph: 'Alleen Stablecog-admins kunnen MCP-clients koppelen.',
+				PublishedBy: 'Gepubliceerd door {host}',
+				SelfRegistered: 'Zelf geregistreerd, onbekende uitgever',
+				RedirectsTo: 'Stuurt door naar {host}',
+				OnDevice: 'Stuurt door naar een app op je apparaat',
+				OnlyIfYouStarted: 'Keur alleen goed als je dit zelf hebt gestart',
+				SignedInAs: 'Ingelogd als',
+				ApproveButton: 'Goedkeuren',
+				DenyButton: 'Weigeren',
+				SuccessTitle: 'Gekoppeld!',
+				SuccessParagraph: 'Je kunt nu teruggaan naar {name}.'
+			}
+		},
 		Subscription: {
 			Status: { ActiveTitle: 'Active', CancellingTitle: 'Cancelling', CancelledTitle: 'Cancelled' },
 			UpdateSubscriptionTitle: 'Abonnement bijwerken',

@@ -674,6 +674,52 @@ const ja: Translation = {
 				}
 			}
 		},
+		ConnectedApps: {
+			MenuTitle: '連携アプリ',
+			Mcp: {
+				Title: '管理者MCP',
+				Paragraph:
+					'Claude、ChatGPT、Cursor などの MCP クライアントを接続すると、あなたとして Stablecog を操作できます。ギャラリーの審査、ユーザーの検索、ログの確認、システムの監視ができます。このサーバー URL をクライアントに追加し、Stablecog が開いたら接続を承認してください。',
+				ServerUrlTitle: 'サーバー URL',
+				NoConnections: 'まだ MCP クライアントを接続していません。',
+				ConnectionsTitle: 'MCP クライアント'
+			},
+			OtherAppsTitle: 'その他のアプリ',
+			AccessTitle: 'アクセス',
+			Access: {
+				ReadTitle: '読み取り専用',
+				WriteTitle: '読み取りと書き込み',
+				ReadParagraph: 'ユーザー、生成、統計、ログを閲覧できます。変更はできません。',
+				WriteParagraph:
+					'さらに、ギャラリーの審査、ユーザーとドメインの禁止、クレジットの付与、生成の削除、モデルと生成バックエンドの変更ができます。'
+			},
+			Badge: {
+				Verified: '認証済み',
+				Unverified: '未認証'
+			},
+			RevokeParagraph:
+				'{name} は管理ツールへのアクセスを直ちに失います。再び使うには、アプリからもう一度接続してください。',
+			Consent: {
+				PageTitle: '{name} を接続',
+				PageTitleFallback: 'アプリを接続',
+				PageParagraph:
+					'このアプリが、あなたとして Stablecog の管理ツールを使う許可を求めています。',
+				SignInTitle: 'アプリを接続',
+				SignInParagraph: 'このアプリを接続するには、管理者アカウントでサインインしてください。',
+				IncompleteParagraph: 'このリクエストは不完全です。アプリからもう一度接続を始めてください。',
+				NotAdminParagraph: 'MCP クライアントを接続できるのは Stablecog の管理者だけです。',
+				PublishedBy: '発行元: {host}',
+				SelfRegistered: '自己登録、発行元不明',
+				RedirectsTo: 'リダイレクト先: {host}',
+				OnDevice: 'このデバイス上のアプリにリダイレクトします',
+				OnlyIfYouStarted: '自分で開始した場合にのみ承認してください',
+				SignedInAs: 'サインイン中:',
+				ApproveButton: '承認',
+				DenyButton: '拒否',
+				SuccessTitle: '接続しました！',
+				SuccessParagraph: '{name} に戻ってください。'
+			}
+		},
 		Subscription: {
 			Status: { ActiveTitle: 'Active', CancellingTitle: 'Cancelling', CancelledTitle: 'Cancelled' },
 			UpdateSubscriptionTitle: 'サブスクリプションを更新',
