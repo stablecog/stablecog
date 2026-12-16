@@ -171,7 +171,7 @@
 
 <MetaTag
 	title="Voiceover | Stablecog"
-	description="Create voiceovers with AI on Stablecog: Free, multilingual and open-source AI image generator using Stable Diffusion, FLUX, and Kandinsky."
+	description="Create voiceovers with AI on Stablecog: Free, multilingual and open-source AI image generator using Ming Image 0.2, Z-Image Turbo and ERNIE-Image Turbo."
 	image_url="{staticAssetBaseUrl}/previews/voiceover-v2.png"
 />
 

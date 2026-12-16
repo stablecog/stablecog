@@ -11,7 +11,7 @@
 
 <MetaTag
 	title="Cancelled | Stablecog"
-	description="Choose a plan that works for you and start using Stablecog. Free, multilingual and open-source AI image generator using Stable Diffusion, FLUX, and Kandinsky."
+	description="Choose a plan that works for you and start using Stablecog. Free, multilingual and open-source AI image generator using Ming Image 0.2, Z-Image Turbo and ERNIE-Image Turbo."
 	image_url="{staticAssetBaseUrl}/previews{$page.url.pathname}-{previewImageVersion}.png"
 />
 

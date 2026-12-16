@@ -415,7 +415,7 @@
 
 <MetaTag
 	title="Logs | Admin"
-	description="Stablecog admin panel. Free, multilingual and open-source AI image generator using Stable Diffusion, FLUX, and Kandinsky."
+	description="Stablecog admin panel. Free, multilingual and open-source AI image generator using Ming Image 0.2, Z-Image Turbo and ERNIE-Image Turbo."
 	image_url="{staticAssetBaseUrl}/previews/home-{previewImageVersion}.png"
 />
 

@@ -8,5 +8,5 @@
 	url={socialAppUrlsAbsolute.twitter}
 	redirectingText={$LL.Redirect.RedirectingToTitle({ name: $LL.Platform.Twitter() })}
 	title="Twitter | Stablecog"
-	description="Follow us on Twitter for updates on Stablecog. Free, multilingual and open-source AI image generator using Stable Diffusion, FLUX, and Kandinsky."
+	description="Follow us on Twitter for updates on Stablecog. Free, multilingual and open-source AI image generator using Ming Image 0.2, Z-Image Turbo and ERNIE-Image Turbo."
 />

@@ -14,6 +14,18 @@ const _sidebar: TSidebarItemBase = {
 			pathname: '/try/models',
 			children: [
 				{
+					title: 'Ming Image 0.2',
+					pathname: '/try/models/ming-image-0-2'
+				},
+				{
+					title: 'Z-Image Turbo',
+					pathname: '/try/models/z-image-turbo'
+				},
+				{
+					title: 'ERNIE-Image Turbo',
+					pathname: '/try/models/ernie-image-turbo'
+				},
+				{
 					title: 'FLUX.1',
 					pathname: '/try/models/flux-1'
 				},

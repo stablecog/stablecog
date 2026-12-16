@@ -1128,6 +1128,24 @@ type RootTranslation = {
 			}
 		}
 		ModelOptions: {
+			'4fbee637-80bf-42d2-a97c-5fbf1df12b97': {
+				/**
+				 * M​i​n​g​ ​I​m​a​g​e​ ​0​.​2
+				 */
+				realName: string
+			}
+			'757aac6d-7d2d-41a5-9a62-24ae4f19353d': {
+				/**
+				 * Z​-​I​m​a​g​e​ ​T​u​r​b​o
+				 */
+				realName: string
+			}
+			'40d93dd0-a93d-476f-9d38-30e4107a9125': {
+				/**
+				 * E​R​N​I​E​-​I​m​a​g​e​ ​T​u​r​b​o
+				 */
+				realName: string
+			}
 			'048b4aa3-5586-47ed-900f-f4341c96bdb2': {
 				/**
 				 * S​t​a​b​l​e​ ​D​i​f​f​u​s​i​o​n​ ​1​.​5
@@ -4798,6 +4816,24 @@ export type TranslationFunctions = {
 			}
 		}
 		ModelOptions: {
+			'4fbee637-80bf-42d2-a97c-5fbf1df12b97': {
+				/**
+				 * Ming Image 0.2
+				 */
+				realName: () => LocalizedString
+			}
+			'757aac6d-7d2d-41a5-9a62-24ae4f19353d': {
+				/**
+				 * Z-Image Turbo
+				 */
+				realName: () => LocalizedString
+			}
+			'40d93dd0-a93d-476f-9d38-30e4107a9125': {
+				/**
+				 * ERNIE-Image Turbo
+				 */
+				realName: () => LocalizedString
+			}
 			'048b4aa3-5586-47ed-900f-f4341c96bdb2': {
 				/**
 				 * Stable Diffusion 1.5
