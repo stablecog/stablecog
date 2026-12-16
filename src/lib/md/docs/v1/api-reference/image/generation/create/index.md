@@ -70,13 +70,11 @@ Below is the simplest example of generating an image. You just send a prompt and
 		You can get the list of available models from the <Code href='/docs/v1/api-reference/image/generation/models'>/v1/image/generation/models</Code> endpoint.
 	</Expandible>
 </Property>
-<Property name="width" type="int" min={256} max={1024}>
-	The width of the image. The value should be a multiple of <Code>8</Code> and follow this formula:
-  <br><Code>{"width * height * inference steps <= 1024 * 1024 * 30"}</Code>.
+<Property name="width" type="int" min={640} max={1536}>
+	The width of the image. Images are generated at one of these sizes (width x height): <Code>1024x1024</Code>, <Code>896x1120</Code>, <Code>1120x896</Code>, <Code>832x1248</Code>, <Code>1248x832</Code>, <Code>720x1280</Code>, <Code>1280x720</Code>, <Code>640x1536</Code> and <Code>1536x640</Code>. Any other <Code>width</Code> and <Code>height</Code> are changed to the size with the closest aspect ratio, and <Code>settings</Code> in the response shows the size that was used.
 </Property>
-<Property name="height" type="int" min={256} max={1024}>
-	The height of the image. The value should be a multiple of <Code>8</Code> and follow this formula:
-  <br><Code>{"height * width * inference steps <= 1024 * 1024 * 30"}</Code>.
+<Property name="height" type="int" min={640} max={1536}>
+	The height of the image. See <Code>width</Code> for the sizes images are generated at.
 </Property>
 <Property name="negative_prompt" type="string">
 	Tell the model what to avoid or exclude when generating the image. The opposite of the <Code>prompt</Code>.
@@ -87,9 +85,8 @@ Below is the simplest example of generating an image. You just send a prompt and
 <Property name="guidance_scale" type="float" min={1} max={20}>
 	How similar the image will be to your prompt. Higher values make the image closer to your prompt and provides less creative freedom to the model.
 </Property>
-<Property name="inference_steps" type="int" min={10} max={50}>
-	How many steps will be taken to generate the image. Higher values usually provide more details (which isn't always a good thing) but take longer to generate. The value should follow this formula:
-	<br><Code>{"inference steps * width * height < 50 * 640 * 640"}</Code>.
+<Property name="inference_steps" type="int">
+	How many steps will be taken to generate the image. Each model uses its own number of steps, so this value is ignored. <Code>settings</Code> in the response shows the steps that were used.
 </Property>
 <Property name="scheduler_id" type="TGenerationSchedulerID" typeModifier="enum">
 	Schedulers define the entire denoising process during diffusion.
@@ -134,10 +131,10 @@ Below is the simplest example of generating an image. You just send a prompt and
 				You can get the list of available models from the <Code href='/docs/v1/api-reference/image/generation/models'>/v1/image/generation/models</Code> endpoint.
 			</Expandible>
 		</Property>
-		<Property name="width" type="int" min={256} max={1024}>
+		<Property name="width" type="int" min={640} max={1536}>
 			The width of the image.
 		</Property>
-		<Property name="height" type="int" min={256} max={1024}>
+		<Property name="height" type="int" min={640} max={1536}>
 			The height of the image.
 		</Property>
 		<Property name="num_outputs" type="int" min={1} max={4}>
