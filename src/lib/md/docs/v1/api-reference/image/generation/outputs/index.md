@@ -103,10 +103,10 @@ This endpoint is for retrieving your generation outputs. Although it supports ma
 						You can get the list of available models from the <Code href='/docs/v1/api-reference/image/generation/models'>/v1/image/generation/models</Code> endpoint.
 					</Expandible>
 				</Property>
-				<Property name="width" type="int" min={256} max={1024}>
+				<Property name="width" type="int" min={256} max={1536}>
 					The width of the image.
 				</Property>
-				<Property name="height" type="int" min={256} max={1024}>
+				<Property name="height" type="int" min={256} max={1536}>
 					The height of the image.
 				</Property>
 				<Property name="prompt" type="TPrompt" typeModifier="object">

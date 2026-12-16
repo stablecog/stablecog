@@ -1,31 +1,39 @@
 {
 	"models": [
 		{
-			"id": "22b0857d-7edc-4d00-9cd9-45aa509db093",
-			"name": "Kandinsky",
+			"id": "4fbee637-80bf-42d2-a97c-5fbf1df12b97",
+			"name": "Ming Image 0.2",
 			"is_default": true,
 			"available_schedulers": [
 				{
-					"id": "b7224e56-1440-43b9-ac86-66d66f9e8c91",
-					"name": "P_SAMPLER"
+					"id": "6fb13b76-9900-4fa4-abf8-8f843e034a7f",
+					"name": "K_EULER"
 				},
 				{
-					"id": "82cf78dd-6afb-48cc-aca6-14224cca6950",
-					"name": "DDIM"
-				}
-			],
-			"default_width": 768,
-			"default_height": 768
-		},
-		{
-			"id": "048b4aa3-5586-47ed-900f-f4341c96bdb2",
-			"name": "Stable Diffusion v1.5",
-			"is_default": false,
-			"available_schedulers": [
+					"id": "af2679a4-dbbb-4950-8c06-c3bb15416ef6",
+					"name": "K_EULER_ANCESTRAL"
+				},
 				{
 					"id": "55027f8b-f046-4e71-bc51-53d5448661e0",
 					"name": "K_LMS"
 				},
+				{
+					"id": "9d175114-9a26-4371-861c-729ba9ecb4da",
+					"name": "DPM++_2M"
+				},
+				{
+					"id": "01e94c28-501d-4c6d-8f00-079f3230bf58",
+					"name": "UNI_PC"
+				}
+			],
+			"default_width": 1024,
+			"default_height": 1024
+		},
+		{
+			"id": "757aac6d-7d2d-41a5-9a62-24ae4f19353d",
+			"name": "Z-Image Turbo",
+			"is_default": false,
+			"available_schedulers": [
 				{
 					"id": "6fb13b76-9900-4fa4-abf8-8f843e034a7f",
 					"name": "K_EULER"
@@ -35,22 +43,26 @@
 					"name": "K_EULER_ANCESTRAL"
 				},
 				{
-					"id": "9d175114-9a26-4371-861c-729ba9ecb4da",
-					"name": "DPM++_2M"
-				}
-			],
-			"default_width": 512,
-			"default_height": 512
-		},
-		{
-			"id": "48a7031d-43b6-4a23-9f8c-8020eb6862e4",
-			"name": "Ghibli Diffusion",
-			"is_default": false,
-			"available_schedulers": [
-				{
 					"id": "55027f8b-f046-4e71-bc51-53d5448661e0",
 					"name": "K_LMS"
 				},
+				{
+					"id": "9d175114-9a26-4371-861c-729ba9ecb4da",
+					"name": "DPM++_2M"
+				},
+				{
+					"id": "01e94c28-501d-4c6d-8f00-079f3230bf58",
+					"name": "UNI_PC"
+				}
+			],
+			"default_width": 1024,
+			"default_height": 1024
+		},
+		{
+			"id": "40d93dd0-a93d-476f-9d38-30e4107a9125",
+			"name": "ERNIE-Image Turbo",
+			"is_default": false,
+			"available_schedulers": [
 				{
 					"id": "6fb13b76-9900-4fa4-abf8-8f843e034a7f",
 					"name": "K_EULER"
@@ -60,162 +72,20 @@
 					"name": "K_EULER_ANCESTRAL"
 				},
 				{
-					"id": "9d175114-9a26-4371-861c-729ba9ecb4da",
-					"name": "DPM++_2M"
-				}
-			],
-			"default_width": 512,
-			"default_height": 512
-		},
-		{
-			"id": "36d9d835-646f-4fc7-b9fe-98654464bf8e",
-			"name": "Arcane Diffusion",
-			"is_default": false,
-			"available_schedulers": [
-				{
 					"id": "55027f8b-f046-4e71-bc51-53d5448661e0",
 					"name": "K_LMS"
 				},
 				{
-					"id": "6fb13b76-9900-4fa4-abf8-8f843e034a7f",
-					"name": "K_EULER"
-				},
-				{
-					"id": "af2679a4-dbbb-4950-8c06-c3bb15416ef6",
-					"name": "K_EULER_ANCESTRAL"
-				},
-				{
 					"id": "9d175114-9a26-4371-861c-729ba9ecb4da",
 					"name": "DPM++_2M"
+				},
+				{
+					"id": "01e94c28-501d-4c6d-8f00-079f3230bf58",
+					"name": "UNI_PC"
 				}
 			],
-			"default_width": 512,
-			"default_height": 512
-		},
-		{
-			"id": "b6c1372f-31a7-457c-907c-d292a6ffef97",
-			"name": "Luna Diffusion",
-			"is_default": false,
-			"available_schedulers": [
-				{
-					"id": "55027f8b-f046-4e71-bc51-53d5448661e0",
-					"name": "K_LMS"
-				},
-				{
-					"id": "6fb13b76-9900-4fa4-abf8-8f843e034a7f",
-					"name": "K_EULER"
-				},
-				{
-					"id": "af2679a4-dbbb-4950-8c06-c3bb15416ef6",
-					"name": "K_EULER_ANCESTRAL"
-				},
-				{
-					"id": "9d175114-9a26-4371-861c-729ba9ecb4da",
-					"name": "DPM++_2M"
-				}
-			],
-			"default_width": 768,
-			"default_height": 768
-		},
-		{
-			"id": "eaa438e1-dbf9-48fd-be71-206f0f257617",
-			"name": "Redshift Diffusion",
-			"is_default": false,
-			"available_schedulers": [
-				{
-					"id": "55027f8b-f046-4e71-bc51-53d5448661e0",
-					"name": "K_LMS"
-				},
-				{
-					"id": "6fb13b76-9900-4fa4-abf8-8f843e034a7f",
-					"name": "K_EULER"
-				},
-				{
-					"id": "af2679a4-dbbb-4950-8c06-c3bb15416ef6",
-					"name": "K_EULER_ANCESTRAL"
-				},
-				{
-					"id": "9d175114-9a26-4371-861c-729ba9ecb4da",
-					"name": "DPM++_2M"
-				}
-			],
-			"default_width": 512,
-			"default_height": 512
-		},
-		{
-			"id": "f7f3d973-ac6f-4a7a-9db8-e89e4fba03a9",
-			"name": "Waifu Diffusion",
-			"is_default": false,
-			"available_schedulers": [
-				{
-					"id": "55027f8b-f046-4e71-bc51-53d5448661e0",
-					"name": "K_LMS"
-				},
-				{
-					"id": "6fb13b76-9900-4fa4-abf8-8f843e034a7f",
-					"name": "K_EULER"
-				},
-				{
-					"id": "af2679a4-dbbb-4950-8c06-c3bb15416ef6",
-					"name": "K_EULER_ANCESTRAL"
-				},
-				{
-					"id": "9d175114-9a26-4371-861c-729ba9ecb4da",
-					"name": "DPM++_2M"
-				}
-			],
-			"default_width": 512,
-			"default_height": 512
-		},
-		{
-			"id": "8acfe4c8-751d-4aa6-8c3c-844e3ef478e0",
-			"name": "Openjourney",
-			"is_default": false,
-			"available_schedulers": [
-				{
-					"id": "55027f8b-f046-4e71-bc51-53d5448661e0",
-					"name": "K_LMS"
-				},
-				{
-					"id": "6fb13b76-9900-4fa4-abf8-8f843e034a7f",
-					"name": "K_EULER"
-				},
-				{
-					"id": "af2679a4-dbbb-4950-8c06-c3bb15416ef6",
-					"name": "K_EULER_ANCESTRAL"
-				},
-				{
-					"id": "9d175114-9a26-4371-861c-729ba9ecb4da",
-					"name": "DPM++_2M"
-				}
-			],
-			"default_width": 512,
-			"default_height": 512
-		},
-		{
-			"id": "fc06f6ab-ed14-4186-a7c0-aaec288d4f38",
-			"name": "22h Diffusion",
-			"is_default": false,
-			"available_schedulers": [
-				{
-					"id": "55027f8b-f046-4e71-bc51-53d5448661e0",
-					"name": "K_LMS"
-				},
-				{
-					"id": "6fb13b76-9900-4fa4-abf8-8f843e034a7f",
-					"name": "K_EULER"
-				},
-				{
-					"id": "af2679a4-dbbb-4950-8c06-c3bb15416ef6",
-					"name": "K_EULER_ANCESTRAL"
-				},
-				{
-					"id": "9d175114-9a26-4371-861c-729ba9ecb4da",
-					"name": "DPM++_2M"
-				}
-			],
-			"default_width": 512,
-			"default_height": 512
+			"default_width": 1024,
+			"default_height": 1024
 		}
 	]
 }

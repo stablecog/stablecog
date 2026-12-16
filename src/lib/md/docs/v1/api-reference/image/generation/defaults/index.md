@@ -64,10 +64,10 @@ Below is an example for retrieving the defaults for the generation operation.
 		You can get the list of available scheduler IDs for a given model from the <Code href='/docs/v1/api-reference/image/generation/models'>/v1/image/generation/models</Code> endpoint.
 	</Expandible>
 </Property>
-<Property name="width" type="int" min={256} max={1024}>
+<Property name="width" type="int" min={640} max={1536}>
 	The default width for the generation operation.
 </Property>
-<Property name="height" type="int" min={256} max={1024}>
+<Property name="height" type="int" min={640} max={1536}>
 	The default height for the generation operation.
 </Property>
 <Property name="num_outputs" type="int" min={1} max={4}>

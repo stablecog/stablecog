@@ -19,13 +19,13 @@
 	],
 	"remaining_credits": 1392,
 	"settings": {
-		"model_id": "22b0857d-7edc-4d00-9cd9-45aa509db093",
-		"scheduler_id": "b7224e56-1440-43b9-ac86-66d66f9e8c91",
-		"width": 768,
-		"height": 768,
+		"model_id": "4fbee637-80bf-42d2-a97c-5fbf1df12b97",
+		"scheduler_id": "af2679a4-dbbb-4950-8c06-c3bb15416ef6",
+		"width": 1024,
+		"height": 1024,
 		"num_outputs": 4,
 		"guidance_scale": 7,
-		"inference_steps": 30,
+		"inference_steps": 12,
 		"seed": 1874745162
 	}
 }
