@@ -5,7 +5,7 @@ import { shortenString } from '$ts/helpers/metaTag';
 import { isUUID } from '$ts/helpers/uuid';
 
 const defaultDescription =
-	'A gallery full of AI-generated images created with Stable Diffusion and Kandinsky. Check out images and their metadata including their prompt, negative prompt, inference steps, guidance scale and seed.';
+	'A gallery full of AI-generated images created with AI models such as Ming Image 0.2, Z-Image Turbo and ERNIE-Image Turbo. Check out images and their metadata including their prompt, negative prompt, inference steps, guidance scale and seed.';
 
 export function getGalleryMeta({
 	searchString,
@@ -31,14 +31,14 @@ export function getGalleryMeta({
 	if (hasSearchString && isUUID(searchString)) {
 		return {
 			title: `Similar to "${shortenString(searchString, 8, false)}" | Gallery | Stablecog`,
-			description: `Generations similar to "${shortenString(searchString, 8, false)}" on Stablecog's gallery. Check out images created with Stable Diffusion and Kandinsky.`
+			description: `Generations similar to "${shortenString(searchString, 8, false)}" on Stablecog's gallery. Check out images created with AI models such as Ming Image 0.2, Z-Image Turbo and ERNIE-Image Turbo.`
 		};
 	}
 
 	if (hasSearchString) {
 		return {
 			title: `"${shortenString(searchString)}" | Gallery | Stablecog`,
-			description: `Search results for "${shortenString(searchString)}" on Stablecog's gallery. Check out images created with Stable Diffusion and Kandinsky.`
+			description: `Search results for "${shortenString(searchString)}" on Stablecog's gallery. Check out images created with AI models such as Ming Image 0.2, Z-Image Turbo and ERNIE-Image Turbo.`
 		};
 	}
 

@@ -38,7 +38,7 @@
 	const toggleAccountMenu = () => (isAccountMenuOpen = !isAccountMenuOpen);
 	const closeAccountMenu = () => (isAccountMenuOpen = false);
 
-	const showBanner = false;
+	const showBanner = true;
 
 	const dontRedirectToRoutes = [
 		{

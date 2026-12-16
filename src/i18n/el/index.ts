@@ -369,6 +369,15 @@ const es: Translation = {
 			}
 		},
 		ModelOptions: {
+			'4fbee637-80bf-42d2-a97c-5fbf1df12b97': {
+				realName: 'Ming Image 0.2'
+			},
+			'757aac6d-7d2d-41a5-9a62-24ae4f19353d': {
+				realName: 'Z-Image Turbo'
+			},
+			'40d93dd0-a93d-476f-9d38-30e4107a9125': {
+				realName: 'ERNIE-Image Turbo'
+			},
 			'048b4aa3-5586-47ed-900f-f4341c96bdb2': {
 				realName: 'Stable Diffusion 1.5'
 			},

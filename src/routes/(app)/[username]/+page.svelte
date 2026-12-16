@@ -148,7 +148,7 @@
 
 <MetaTag
 	title="@{data.username} | Stablecog"
-	description="Check out the profile of @{data.username} on Stablecog: Free, multilingual and open-source AI image generator using Stable Diffusion, FLUX, and Kandinsky."
+	description="Check out the profile of @{data.username} on Stablecog: Free, multilingual and open-source AI image generator using Ming Image 0.2, Z-Image Turbo and ERNIE-Image Turbo."
 	image_url={getPreviewImageUrlForUserProfile(data.username)}
 	canonical="{canonicalUrl}{$page.url.pathname}"
 	robots="noindex"

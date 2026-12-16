@@ -23,10 +23,9 @@ const kandinsky22SchedulerIds: TAvailableSchedulerId[] = [
 ];
 
 export const availableGenerationModelIds = [
-	'0a99668b-45bd-4f7e-aa9c-f9aaa41ef13b',
-	'986d447d-c38b-4218-a2c8-6e0b691f47ec',
-	'9fa49c00-109d-430f-9ddd-449f02e2c71a',
-	'4e54440f-ee17-4712-b4b6-0671b94d685d'
+	'4fbee637-80bf-42d2-a97c-5fbf1df12b97',
+	'757aac6d-7d2d-41a5-9a62-24ae4f19353d',
+	'40d93dd0-a93d-476f-9d38-30e4107a9125'
 	/* '8002bc51-7260-468f-8840-cf1e6dbe3f8a',
 	'b6c1372f-31a7-457c-907c-d292a6ffef97',
 	'fc06f6ab-ed14-4186-a7c0-aaec288d4f38',
@@ -46,6 +45,21 @@ export const generationModels: Record<
 		img2imgNotSupported?: boolean;
 	}
 > = {
+	'4fbee637-80bf-42d2-a97c-5fbf1df12b97': {
+		name: 'Ming Image 0.2',
+		supportedSchedulerIds: sdSharedSchedulerIds,
+		img2imgNotSupported: true
+	},
+	'757aac6d-7d2d-41a5-9a62-24ae4f19353d': {
+		name: 'Z-Image Turbo',
+		supportedSchedulerIds: sdSharedSchedulerIds,
+		img2imgNotSupported: true
+	},
+	'40d93dd0-a93d-476f-9d38-30e4107a9125': {
+		name: 'ERNIE-Image Turbo',
+		supportedSchedulerIds: sdSharedSchedulerIds,
+		img2imgNotSupported: true
+	},
 	'0a99668b-45bd-4f7e-aa9c-f9aaa41ef13b': {
 		name: 'FLUX.1',
 		supportedSchedulerIds: sdSharedSchedulerIds,
@@ -115,17 +129,16 @@ export const generationModels: Record<
 } as const;
 
 export const generationModelIdDefault: TAvailableGenerationModelId =
-	'0a99668b-45bd-4f7e-aa9c-f9aaa41ef13b';
+	'4fbee637-80bf-42d2-a97c-5fbf1df12b97';
 
 export const modelIdToDisplayName = derived<
 	[Readable<TranslationFunctions>],
 	Record<TAvailableGenerationModelId, string>
 >([LL], ([$LL]) => {
 	let obj: Record<TAvailableGenerationModelId, string> = {
-		'0a99668b-45bd-4f7e-aa9c-f9aaa41ef13b': 'FLUX.1',
-		'986d447d-c38b-4218-a2c8-6e0b691f47ec': 'Stable Diffusion 3',
-		'9fa49c00-109d-430f-9ddd-449f02e2c71a': 'Kandinsky 2.2',
-		'4e54440f-ee17-4712-b4b6-0671b94d685d': 'SSD-1B'
+		'4fbee637-80bf-42d2-a97c-5fbf1df12b97': 'Ming Image 0.2',
+		'757aac6d-7d2d-41a5-9a62-24ae4f19353d': 'Z-Image Turbo',
+		'40d93dd0-a93d-476f-9d38-30e4107a9125': 'ERNIE-Image Turbo'
 		/* '8002bc51-7260-468f-8840-cf1e6dbe3f8a': 'SDXL',
 		'b6c1372f-31a7-457c-907c-d292a6ffef97': 'Luna Diffusion',
 		'fc06f6ab-ed14-4186-a7c0-aaec288d4f38': '22h Diffusion',
@@ -143,21 +156,19 @@ export const availableModelIdDropdownItems = derived(
 	($modelIdToDisplayName) => {
 		const items: TTab<TAvailableGenerationModelId>[] = [
 			{
-				label: $modelIdToDisplayName['0a99668b-45bd-4f7e-aa9c-f9aaa41ef13b'],
-				value: '0a99668b-45bd-4f7e-aa9c-f9aaa41ef13b',
+				label: $modelIdToDisplayName['4fbee637-80bf-42d2-a97c-5fbf1df12b97'],
+				value: '4fbee637-80bf-42d2-a97c-5fbf1df12b97',
 				isNew: true
 			},
 			{
-				label: $modelIdToDisplayName['986d447d-c38b-4218-a2c8-6e0b691f47ec'],
-				value: '986d447d-c38b-4218-a2c8-6e0b691f47ec'
+				label: $modelIdToDisplayName['757aac6d-7d2d-41a5-9a62-24ae4f19353d'],
+				value: '757aac6d-7d2d-41a5-9a62-24ae4f19353d',
+				isNew: true
 			},
 			{
-				label: $modelIdToDisplayName['9fa49c00-109d-430f-9ddd-449f02e2c71a'],
-				value: '9fa49c00-109d-430f-9ddd-449f02e2c71a'
-			},
-			{
-				label: $modelIdToDisplayName['4e54440f-ee17-4712-b4b6-0671b94d685d'],
-				value: '4e54440f-ee17-4712-b4b6-0671b94d685d'
+				label: $modelIdToDisplayName['40d93dd0-a93d-476f-9d38-30e4107a9125'],
+				value: '40d93dd0-a93d-476f-9d38-30e4107a9125',
+				isNew: true
 			}
 			/* {
 				label: $modelIdToDisplayName['8002bc51-7260-468f-8840-cf1e6dbe3f8a'],
