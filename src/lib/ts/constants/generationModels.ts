@@ -52,8 +52,7 @@ export const generationModels: Record<
 	},
 	'757aac6d-7d2d-41a5-9a62-24ae4f19353d': {
 		name: 'Z-Image Turbo',
-		supportedSchedulerIds: sdSharedSchedulerIds,
-		img2imgNotSupported: true
+		supportedSchedulerIds: sdSharedSchedulerIds
 	},
 	'40d93dd0-a93d-476f-9d38-30e4107a9125': {
 		name: 'ERNIE-Image Turbo',
