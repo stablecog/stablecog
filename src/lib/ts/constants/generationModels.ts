@@ -62,7 +62,8 @@ export const generationModels: Record<
 	'40d93dd0-a93d-476f-9d38-30e4107a9125': {
 		name: 'ERNIE-Image Turbo',
 		supportedSchedulerIds: sdSharedSchedulerIds,
-		img2imgNotSupported: true
+		// keeps the layout well: edits land at 20%
+		initImageStrengthDefault: 20
 	},
 	'0a99668b-45bd-4f7e-aa9c-f9aaa41ef13b': {
 		name: 'FLUX.1',
