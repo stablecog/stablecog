@@ -101,7 +101,7 @@ Below is the simplest example of generating an image. You just send a prompt and
 	An image URL to base the generation on. The generations using this parameter are often called <Code>img2img</Code> or <Code>image to image</Code> generations.
 </Property>
 <Property name="prompt_strength" type="float" min={0} max={1}>
-	How the model should prioritize <Code>init_image_url</Code> and <Code>prompt</Code>. Higher value will follow the <Code>prompt</Code> more closely, lower value will follow the <Code>init_image_url</Code> more closely. Defaults to <Code>0.5</Code>, or <Code>0.7</Code> for Z-Image Turbo.
+	How the model should prioritize <Code>init_image_url</Code> and <Code>prompt</Code>. Higher value will follow the <Code>prompt</Code> more closely, lower value will follow the <Code>init_image_url</Code> more closely. Defaults to <Code>0.5</Code>, or <Code>0.7</Code> for Z-Image Turbo and <Code>0.8</Code> for ERNIE-Image Turbo.
 </Property>
 
 <Spacer/>
