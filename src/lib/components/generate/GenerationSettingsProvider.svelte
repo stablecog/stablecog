@@ -26,8 +26,6 @@
 		guidanceScaleMin,
 		inferenceStepsDefault,
 		initImageStrengthDefault,
-		initImageStrengthMax,
-		initImageStrengthMin,
 		numOutputsDefault,
 		numOutputsMax,
 		numOutputsMaxFree,
@@ -63,7 +61,6 @@
 		guidanceScale,
 		imageSize,
 		inferenceSteps,
-		initImageStrength,
 		modelId,
 		negativePrompt,
 		numOutputs,
@@ -133,6 +130,21 @@
 	);
 	generationInferenceSteps.set(inferenceStepsDefault);
 
+	// The slider starts at the model's own default, and resets to it when the model changes
+	// (the same image strength means different things on different models). A strength from
+	// the URL (serverData) is kept for the first model.
+	let initImageStrengthModelId: string | undefined = undefined;
+	function setInitImageStrengthForModel() {
+		if (initImageStrengthModelId === $generationModelId) return;
+		const first = initImageStrengthModelId === undefined;
+		initImageStrengthModelId = $generationModelId;
+		if (first && isValue(serverData.init_image_strength) && serverData.init_image_strength !== null)
+			return;
+		generationInitImageStrength.set(
+			generationModels[$generationModelId]?.initImageStrengthDefault ?? initImageStrengthDefault
+		);
+	}
+
 	$: [$generationModelId], withCheck(setLocalModelId);
 	$: [$generationAspectRatio], withCheck(setLocalImageSizeBasedOnAspectRatio);
 	$: [$generationNumOutputs], withCheck(setLocalNumOutputs);
@@ -148,6 +160,7 @@
 		setEstimatedGenerationDuration();
 
 	$: $generationModelId, enforceSupportedSchedulerId();
+	$: $generationModelId, setInitImageStrengthForModel();
 
 	$: supportedSchedulerIdDropdownItems = $availableSchedulerIdDropdownItems.filter((i) =>
 		generationModels[$generationModelId].supportedSchedulerIds.includes(i.value)
@@ -365,13 +378,6 @@
 			!generationModels[$generationModelId].supportedSchedulerIds.includes($generationSchedulerId)
 		) {
 			generationSchedulerId.set(generationModels[$generationModelId].supportedSchedulerIds[0]);
-		}
-		if (
-			!isValue(serverData.init_image_strength) &&
-			$initImageStrength >= initImageStrengthMin &&
-			$initImageStrength <= initImageStrengthMax
-		) {
-			generationInitImageStrength.set($initImageStrength);
 		}
 		if (serverData.advanced_mode === true) {
 			advancedModeApp.set(true);

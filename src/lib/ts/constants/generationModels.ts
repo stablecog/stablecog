@@ -43,6 +43,9 @@ export const generationModels: Record<
 		supportedSchedulerIds: TAvailableSchedulerId[];
 		active?: boolean;
 		img2imgNotSupported?: boolean;
+		// image strength (%) the slider starts at for this model, if not initImageStrengthDefault;
+		// keep in sync with sc-go's MODEL_PROMPT_STRENGTH_DEFAULTS (prompt strength = 1 - this / 100)
+		initImageStrengthDefault?: number;
 	}
 > = {
 	'4fbee637-80bf-42d2-a97c-5fbf1df12b97': {
@@ -52,7 +55,9 @@ export const generationModels: Record<
 	},
 	'757aac6d-7d2d-41a5-9a62-24ae4f19353d': {
 		name: 'Z-Image Turbo',
-		supportedSchedulerIds: sdSharedSchedulerIds
+		supportedSchedulerIds: sdSharedSchedulerIds,
+		// few steps: at 50% the image barely changes, at 30% the prompt lands and the layout stays
+		initImageStrengthDefault: 30
 	},
 	'40d93dd0-a93d-476f-9d38-30e4107a9125': {
 		name: 'ERNIE-Image Turbo',
