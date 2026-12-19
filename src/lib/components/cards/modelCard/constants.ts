@@ -1,1 +1,1 @@
-export const modelImageVersion = 'v17';
+export const modelImageVersion = 'v18';
