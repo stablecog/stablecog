@@ -22,7 +22,6 @@
 	import LikeButton from '$components/primitives/buttons/LikeButton.svelte';
 	import { sessionStore } from '$ts/constants/supabase';
 	import { doesContainTarget } from '$ts/helpers/doesContainTarget';
-	import type { TImgProxyQuality } from '$ts/helpers/imgproxy';
 	import { logGalleryGenerationOpened } from '$ts/helpers/loggers';
 	import {
 		adminGalleryCurrentFilter,
@@ -49,7 +48,6 @@
 	export let isGalleryEditActive: boolean = false;
 	export let cardWidth: number | undefined = undefined;
 	export let setSearchQuery: ((query: string) => void) | undefined = undefined;
-	export let imageQualityPreset: TImgProxyQuality | undefined = undefined;
 
 	$: srcHighest =
 		generation.selected_output.upscaled_image_url ?? generation.selected_output.image_url;
@@ -202,7 +200,8 @@
 		<IconNoImage class="h-10 w-10 text-c-on-bg/50" />
 	</div>
 {:else}
-	<SrcsetProvider {imageQualityPreset} src={srcHighest} {cardType} let:sizes let:srcset>
+	<!-- Grid sizes are made from the normal image: resizing the much bigger upscaled one costs far more. -->
+	<SrcsetProvider src={srcLowest} {cardType} let:sizes let:srcset>
 		<div class="absolute left-0 top-0 h-full w-full">
 			<img
 				loading="lazy"

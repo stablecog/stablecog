@@ -172,7 +172,7 @@
 							: 'opacity-0'}"
 						src={getImgProxySrc({
 							src: initialFirstOutput.image_url,
-							preset: '32w'
+							preset: '128w'
 						})}
 						width={initialFirstOutput.generation.width}
 						height={initialFirstOutput.generation.height}
