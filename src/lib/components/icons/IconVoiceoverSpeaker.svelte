@@ -9,7 +9,7 @@
 	let classes = 'w-6 h-6';
 
 	$: _src = `${env.PUBLIC_BUCKET_AUX_URL}/voiceover/speakers/${type}.jpeg`;
-	$: src = getImgProxySrc({ src: _src, preset: '64w' });
+	$: src = getImgProxySrc({ src: _src, preset: '128w' });
 	$: srcset = getImgProxySrcSetSmall({ src: _src });
 
 	const width = '64';

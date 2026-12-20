@@ -11,7 +11,7 @@
 	let classes = 'w-6 h-6';
 	const imageFolder = '1x1';
 	$: imageUrl = imageUrlFromModelId(type);
-	$: src = getImgProxySrc({ src: imageUrl, preset: '64w' });
+	$: src = getImgProxySrc({ src: imageUrl, preset: '128w' });
 	$: srcset = getImgProxySrcSetSmall({ src: imageUrl });
 	const width = '64';
 	const height = '64';

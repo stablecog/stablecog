@@ -1,105 +1,76 @@
 import { env } from '$env/dynamic/public';
 import { Base64 } from 'js-base64';
 
-type TImgProxyPreset =
-	| '32w'
-	| '64w'
-	| '128w'
-	| '256w'
-	| '512w'
-	| '768w'
-	| '1024w'
-	| '1536w'
-	| '1920w'
-	| '2560w'
-	| '3840w'
-	| 'full';
-
-export type TImgProxyQuality = 'q50' | 'q60' | 'q70';
-
-export const imageQualityLowDefault: TImgProxyQuality = 'q70';
+// Every image URL on the site uses one of these sizes, each always with the same quality, so
+// visitors (and bots) share a few cached URLs per image instead of 20+ variants. Cloudflare
+// rewrites requests for older sizes to the nearest of these. Changing this list changes every
+// image URL: keep it in sync with the Cloudflare rewrite rules for img.stablecog.com.
+type TImgProxyPreset = '128w' | '256w' | '512w' | '1024w' | '1920w' | 'full';
 
 type TExtension = 'jpeg' | 'webp' | 'png';
 
-const srcsetEntriesSmall: TImgProxyPreset[] = ['32w', '64w', '128w', '256w'];
-const srcsetEntries: TImgProxyPreset[] = [
-	'128w',
-	'256w',
-	'512w',
-	'768w',
-	'1024w',
-	'1536w',
-	'1920w',
-	'2560w',
-	'3840w'
-];
+const presetQuality: Record<TImgProxyPreset, string | undefined> = {
+	'128w': 'q70',
+	'256w': 'q70',
+	'512w': 'q70',
+	'1024w': 'q70',
+	'1920w': undefined,
+	full: undefined
+};
+
+const srcsetEntriesSmall: TImgProxyPreset[] = ['128w', '256w'];
+const srcsetEntries: TImgProxyPreset[] = ['128w', '256w', '512w', '1024w', '1920w'];
 const srcDefault: TImgProxyPreset = '1920w';
 const extensionDefault: TExtension = 'webp';
 
 export function getImgProxySrc({
 	src,
 	preset,
-	extension = extensionDefault,
-	quality
+	extension = extensionDefault
 }: {
 	src: string;
 	preset: TImgProxyPreset;
 	extension?: TExtension;
-	quality?: TImgProxyQuality;
 }) {
-	let presets: string[] = [preset];
-	if (quality !== undefined) {
-		presets.push(quality);
-	}
-	return `${env.PUBLIC_IMGPROXY_URL}/insecure/${presets.join(':')}/${Base64.encodeURL(src)}.${extension}`;
+	const quality = presetQuality[preset];
+	const presets = quality === undefined ? preset : `${preset}:${quality}`;
+	return `${env.PUBLIC_IMGPROXY_URL}/insecure/${presets}/${Base64.encodeURL(src)}.${extension}`;
 }
 
 export function getImgProxySrcFull({
 	src,
-	extension = extensionDefault,
-	quality
+	extension = extensionDefault
 }: {
 	src: string;
 	extension?: TExtension;
-	quality?: TImgProxyQuality;
 }) {
-	return getImgProxySrc({ src, preset: 'full', extension, quality });
+	return getImgProxySrc({ src, preset: 'full', extension });
+}
+
+function buildSrcSet(src: string, entries: TImgProxyPreset[], extension: TExtension) {
+	return entries
+		.map((preset) => `${getImgProxySrc({ src, preset, extension })} ${preset}`)
+		.join(',');
 }
 
 export function getImgProxySrcSet({
 	src,
-	extension = extensionDefault,
-	quality
+	extension = extensionDefault
 }: {
 	src: string;
 	extension?: TExtension;
-	quality?: TImgProxyQuality;
 }) {
-	let srcset = '';
-	for (let i = 0; i < srcsetEntries.length; i++) {
-		srcset += `${getImgProxySrc({ src, preset: srcsetEntries[i], extension, quality })} ${
-			srcsetEntries[i]
-		},`;
-	}
-	return srcset.slice(0, -1);
+	return buildSrcSet(src, srcsetEntries, extension);
 }
 
 export function getImgProxySrcSetSmall({
 	src,
-	extension = extensionDefault,
-	quality
+	extension = extensionDefault
 }: {
 	src: string;
 	extension?: TExtension;
-	quality?: TImgProxyQuality;
 }) {
-	let srcset = '';
-	for (let i = 0; i < srcsetEntriesSmall.length; i++) {
-		srcset += `${getImgProxySrc({ src, preset: srcsetEntries[i], extension, quality })} ${
-			srcsetEntries[i]
-		},`;
-	}
-	return srcset.slice(0, -1);
+	return buildSrcSet(src, srcsetEntriesSmall, extension);
 }
 
 export function getImgProxySrcDefault(src: string) {

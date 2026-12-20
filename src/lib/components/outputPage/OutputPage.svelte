@@ -159,7 +159,7 @@
 						class="absolute left-0 top-0 h-full w-full scale-102 transform blur-xl filter"
 						src={getImgProxySrc({
 							src: currentImageUrl,
-							preset: '64w'
+							preset: '128w'
 						})}
 						width={currentImageWidth}
 						height={currentImageHeight}

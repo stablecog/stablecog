@@ -44,7 +44,6 @@
 	import { generateSSEId } from '$ts/helpers/generateSSEId';
 	import { getGenerateSimilarUrlFromParams } from '$ts/helpers/getGenerationUrlFromParams';
 	import { getRelativeDate } from '$ts/helpers/getRelativeDate';
-	import { imageQualityLowDefault } from '$ts/helpers/imgproxy';
 	import { adminGallerySelectedOutputIds } from '$ts/stores/admin/gallery';
 	import { generateMode } from '$ts/stores/generate/generateMode';
 	import { lastClickedOutputId } from '$ts/stores/lastClickedOutputId';
@@ -416,13 +415,7 @@
 		<div class="relative flex items-center self-stretch">
 			{#if generation.selected_output.image_url}
 				{#key generation.selected_output.id}
-					<SrcsetProvider
-						imageQualityPreset={imageQualityLowDefault}
-						src={backgroundImageUrl}
-						cardType={modalType}
-						let:sizes
-						let:srcset
-					>
+					<SrcsetProvider src={backgroundImageUrl} cardType={modalType} let:sizes let:srcset>
 						<img
 							class="translate-3d-0 absolute left-0 top-0 h-full w-full scale-125 transform blur-xl"
 							{sizes}
