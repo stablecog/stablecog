@@ -36,20 +36,26 @@
 	});
 </script>
 
+<!-- The border is drawn by an overlay on top of the content instead of on this div, so the
+	clickable image reaches the card's edge and hovering the lit-up border can always click. -->
 <div
-	class="relative z-0 flex h-full w-full flex-col overflow-hidden bg-c-bg-secondary
-		transition {cardType === 'generate'
-		? output.image_url &&
-			!output.is_deleted &&
-			output.status !== 'failed' &&
-			output.status !== 'failed-nsfw' &&
-			output.status !== 'failed-nsfw-prompt'
-			? 'rounded-lg border-1.5 hover:border-c-primary'
-			: 'rounded-lg border-1.5'
-		: 'rounded-xl border-1.5'} {isSelected
-		? 'border-c-primary'
-		: 'border-c-bg-secondary'} {isHoverable ? 'hover:border-c-primary/75' : ''}"
+	class="group/card relative z-0 flex h-full w-full flex-col overflow-hidden bg-c-bg-secondary {cardType ===
+	'generate'
+		? 'rounded-lg'
+		: 'rounded-xl'}"
 >
+	<div
+		class="pointer-events-none absolute left-0 top-0 z-40 h-full w-full rounded-[inherit] border-1.5 transition {isSelected
+			? 'border-c-primary'
+			: 'border-c-bg-secondary'} {cardType === 'generate' &&
+		output.image_url &&
+		!output.is_deleted &&
+		output.status !== 'failed' &&
+		output.status !== 'failed-nsfw' &&
+		output.status !== 'failed-nsfw-prompt'
+			? 'group-hover/card:border-c-primary'
+			: ''} {isHoverable ? 'group-hover/card:border-c-primary/75' : ''}"
+	/>
 	<div class="group relative z-0 w-full flex-1 overflow-hidden">
 		{#if output.generation.outputs !== undefined}
 			{#if output.status !== 'failed' && output.status !== 'failed-nsfw' && output.status !== 'failed-nsfw-prompt'}
