@@ -1560,10 +1560,6 @@ type RootTranslation = {
 		 */
 		LogsTab: string
 		/**
-		 * S​y​s​t​e​m
-		 */
-		SystemTab: string
-		/**
 		 * U​s​e​r​s
 		 */
 		UsersTab: string
@@ -5248,10 +5244,6 @@ export type TranslationFunctions = {
 		 */
 		LogsTab: () => LocalizedString
 		/**
-		 * System
-		 */
-		SystemTab: () => LocalizedString
-		/**
 		 * Users
 		 */
 		UsersTab: () => LocalizedString
@@ -5788,7 +5780,7 @@ export type TranslationFunctions = {
 				 */
 				ReadParagraph: () => LocalizedString
 				/**
-				 * Also review the gallery, ban users and domains, gift credits, delete generations, and change models and the generation backend.
+				 * Also review the gallery, ban users and domains, gift credits, delete generations, and change models.
 				 */
 				WriteParagraph: () => LocalizedString
 			}

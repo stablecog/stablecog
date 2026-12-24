@@ -531,7 +531,6 @@ const es: Translation = {
 		ServersTab: 'Διακομιστές',
 		AdminGalleryTab: 'Συλλογή Διαχειριστή',
 		LogsTab: 'Logs',
-		SystemTab: 'System',
 		UsersTab: 'Χρήστες',
 		Users: {
 			ConfirmAction: {
@@ -711,7 +710,7 @@ const es: Translation = {
 				ReadParagraph:
 					'Προβολή χρηστών, δημιουργιών, στατιστικών και logs. Δεν μπορεί να αλλάξει τίποτα.',
 				WriteParagraph:
-					'Επιπλέον έλεγχος της γκαλερί, αποκλεισμός χρηστών και domains, δωρεά credits, διαγραφή δημιουργιών και αλλαγή μοντέλων και του backend δημιουργίας.'
+					'Επιπλέον έλεγχος της γκαλερί, αποκλεισμός χρηστών και domains, δωρεά credits, διαγραφή δημιουργιών και αλλαγή μοντέλων.'
 			},
 			Badge: {
 				Verified: 'Επαληθευμένη',

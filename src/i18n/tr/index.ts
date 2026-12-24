@@ -537,7 +537,6 @@ const tr: Translation = {
 		ServersTab: 'Sunucular',
 		AdminGalleryTab: 'Admin Galerisi',
 		LogsTab: 'Logs',
-		SystemTab: 'System',
 		UsersTab: 'Kullanıcılar',
 		Users: {
 			ConfirmAction: {
@@ -713,7 +712,7 @@ const tr: Translation = {
 				ReadParagraph:
 					'Kullanıcıları, üretimleri, istatistikleri ve logları görüntüler. Hiçbir şeyi değiştiremez.',
 				WriteParagraph:
-					'Ayrıca galeriyi inceler, kullanıcıları ve alan adlarını yasaklar, kredi hediye eder, üretimleri siler, modelleri ve üretim altyapısını değiştirir.'
+					'Ayrıca galeriyi inceler, kullanıcıları ve alan adlarını yasaklar, kredi hediye eder, üretimleri siler, modelleri değiştirir.'
 			},
 			Badge: {
 				Verified: 'Doğrulanmış',

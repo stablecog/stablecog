@@ -512,7 +512,6 @@ const de: Translation = {
 		ServersTab: 'Server',
 		AdminGalleryTab: 'Galerie',
 		LogsTab: 'Logs',
-		SystemTab: 'System',
 		UsersTab: 'Benutzer',
 		Users: {
 			ConfirmAction: {
@@ -687,7 +686,7 @@ const de: Translation = {
 				WriteTitle: 'Lesen & schreiben',
 				ReadParagraph: 'Nutzer, Generierungen, Statistiken und Logs ansehen. Kann nichts ändern.',
 				WriteParagraph:
-					'Außerdem die Galerie prüfen, Nutzer und Domains sperren, Credits verschenken, Generierungen löschen sowie Modelle und das Generierungs-Backend ändern.'
+					'Außerdem die Galerie prüfen, Nutzer und Domains sperren, Credits verschenken, Generierungen löschen sowie Modelle ändern.'
 			},
 			Badge: {
 				Verified: 'Verifiziert',

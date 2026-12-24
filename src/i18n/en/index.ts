@@ -513,7 +513,6 @@ const en: BaseTranslation = {
 		ServersTab: 'Servers',
 		AdminGalleryTab: 'Admin Gallery',
 		LogsTab: 'Logs',
-		SystemTab: 'System',
 		UsersTab: 'Users',
 		Users: {
 			ConfirmAction: {
@@ -686,7 +685,7 @@ const en: BaseTranslation = {
 				WriteTitle: 'Read & write',
 				ReadParagraph: "Look up users, generations, stats and logs. It can't change anything.",
 				WriteParagraph:
-					'Also review the gallery, ban users and domains, gift credits, delete generations, and change models and the generation backend.'
+					'Also review the gallery, ban users and domains, gift credits, delete generations, and change models.'
 			},
 			Badge: {
 				Verified: 'Verified',

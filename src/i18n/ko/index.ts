@@ -513,7 +513,6 @@ const ko: Translation = {
 		ServersTab: '서버',
 		AdminGalleryTab: '갤러리',
 		LogsTab: 'Logs',
-		SystemTab: 'System',
 		UsersTab: '사용자',
 		Users: {
 			ConfirmAction: {
@@ -687,7 +686,7 @@ const ko: Translation = {
 				WriteTitle: '읽기 및 쓰기',
 				ReadParagraph: '사용자, 생성물, 통계, 로그를 조회합니다. 아무것도 변경할 수 없습니다.',
 				WriteParagraph:
-					'추가로 갤러리 검토, 사용자 및 도메인 차단, 크레딧 지급, 생성물 삭제, 모델 및 생성 백엔드 변경이 가능합니다.'
+					'추가로 갤러리 검토, 사용자 및 도메인 차단, 크레딧 지급, 생성물 삭제, 모델 변경이 가능합니다.'
 			},
 			Badge: {
 				Verified: '인증됨',

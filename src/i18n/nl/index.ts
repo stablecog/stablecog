@@ -515,7 +515,6 @@ const nl: Translation = {
 		ServersTab: 'Servers',
 		AdminGalleryTab: 'Galerij',
 		LogsTab: 'Logs',
-		SystemTab: 'System',
 		UsersTab: 'Gebruikers',
 		Users: {
 			ConfirmAction: {
@@ -691,7 +690,7 @@ const nl: Translation = {
 				WriteTitle: 'Lezen en schrijven',
 				ReadParagraph: 'Gebruikers, generaties, statistieken en logs bekijken. Kan niets wijzigen.',
 				WriteParagraph:
-					'Ook de galerij beoordelen, gebruikers en domeinen blokkeren, credits schenken, generaties verwijderen en modellen en de generatie-backend wijzigen.'
+					'Ook de galerij beoordelen, gebruikers en domeinen blokkeren, credits schenken, generaties verwijderen en modellen wijzigen.'
 			},
 			Badge: {
 				Verified: 'Geverifieerd',
