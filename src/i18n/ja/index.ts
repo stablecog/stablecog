@@ -523,7 +523,6 @@ const ja: Translation = {
 		ServersTab: 'サーバ',
 		AdminGalleryTab: '管理用ギャラリー',
 		LogsTab: 'Logs',
-		SystemTab: 'System',
 		UsersTab: 'ユーザー',
 		Users: {
 			ConfirmAction: {
@@ -700,7 +699,7 @@ const ja: Translation = {
 				WriteTitle: '読み取りと書き込み',
 				ReadParagraph: 'ユーザー、生成、統計、ログを閲覧できます。変更はできません。',
 				WriteParagraph:
-					'さらに、ギャラリーの審査、ユーザーとドメインの禁止、クレジットの付与、生成の削除、モデルと生成バックエンドの変更ができます。'
+					'さらに、ギャラリーの審査、ユーザーとドメインの禁止、クレジットの付与、生成の削除、モデルの変更ができます。'
 			},
 			Badge: {
 				Verified: '認証済み',

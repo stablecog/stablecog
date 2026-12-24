@@ -33,12 +33,6 @@
 			href: '/admin/logs',
 			show: isSuperAdmin($userSummary?.roles || []),
 			icon: 'logs'
-		},
-		{
-			title: $LL.Admin.SystemTab(),
-			href: '/admin/system',
-			show: isSuperAdmin($userSummary?.roles || []),
-			icon: 'system'
 		}
 	];
 </script>
